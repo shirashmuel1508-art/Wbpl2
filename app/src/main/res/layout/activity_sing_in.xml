@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="#FFF5FA">
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_gravity="right"
+        android:layout_marginBottom="15dp"
+        android:text="חזור →"
+        android:textSize="16sp"
+        android:textColor="#59416F"
+        android:backgroundTint="#EDE2FA" />
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:src="@drawable/logo4"
+        android:contentDescription="CourtPlan" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CourtPlan"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#59416F" />
+
+    <TextView
+        android:id="@+id/loginTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="כניסת שחקנית"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#59416F" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="30dp"
+        android:hint="כתובת אימייל"
+        android:inputType="textEmailAddress"
+        android:background="#FFFFFF"
+        android:padding="15dp"
+        android:textColor="#443354"
+        android:textColorHint="#A594AE" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="15dp"
+        android:hint="סיסמה"
+        android:inputType="textPassword"
+        android:background="#FFFFFF"
+        android:padding="15dp"
+        android:textColor="#443354"
+        android:textColorHint="#A594AE" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="25dp"
+        android:text="התחברות"
+        android:backgroundTint="#D779AA"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/btnRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="אין לך חשבון? הרשמה"
+        android:textColor="#9871B4"
+        android:textSize="16sp" />
+
+</LinearLayout>
