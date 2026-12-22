@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF7FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layoutDirection="rtl"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="לוח אימונים ומשחקים"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#59416F"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="כל הפעילויות הקרובות שלך"
+            android:textSize="16sp"
+            android:textColor="#9672B0"/>
+
+        <Button
+            android:id="@+id/btnAddTraining"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#9672B0"
+            android:text="+ הוספת אימון"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <CalendarView
+            android:id="@+id/calendarView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/card_white"
+            android:firstDayOfWeek="1"/>
+
+        <TextView
+            android:id="@+id/selectedDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="הפעילויות בתאריך שנבחר"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#59416F"/>
+
+        <LinearLayout
+            android:id="@+id/eventsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/noEventsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_purple"
+                android:padding="24dp"
+                android:gravity="center"
+                android:text="בחרי תאריך בלוח השנה"
+                android:textSize="16sp"
+                android:textColor="#59416F"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

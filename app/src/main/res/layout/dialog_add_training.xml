@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFF7FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layoutDirection="rtl"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="הוספת אימון חדש"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#59416F"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="מלאי את פרטי האימון"
+            android:textColor="#9672B0"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Training date -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="תאריך האימון"
+            android:textColor="#59416F"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnSelectDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="בחירת תאריך"
+            android:backgroundTint="#EDE0FF"
+            android:textColor="#59416F"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Training time -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="שעת האימון"
+            android:textColor="#59416F"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnSelectTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="בחירת שעה"
+            android:backgroundTint="#EDE0FF"
+            android:textColor="#59416F"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Location -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="מיקום האימון"
+            android:textColor="#59416F"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/editLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_white"
+            android:hint="לדוגמה: אולם הספורט"
+            android:inputType="text"
+            android:textColor="#59416F"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Equipment -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ציוד נדרש"
+            android:textColor="#59416F"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/editEquipment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_white"
+            android:hint="מים, כדור, נעלי כדורסל"
+            android:inputType="textMultiLine"
+            android:textColor="#59416F"
+            android:minLines="2"
+            android:gravity="top|start"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Training goal -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="מטרת האימון"
+            android:textColor="#59416F"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/editGoal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_white"
+            android:hint="לדוגמה: שיפור קליעות לסל"
+            android:inputType="textMultiLine"
+            android:textColor="#59416F"
+            android:minLines="2"
+            android:gravity="top|start"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Save button -->
+
+        <Button
+            android:id="@+id/btnSaveTraining"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="שמירת אימון"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#9672B0"/>
+
+        <!-- Cancel button -->
+
+        <TextView
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ביטול"
+            android:textColor="#9672B0"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
