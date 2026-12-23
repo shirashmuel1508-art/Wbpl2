@@ -1,28 +1,41 @@
 package com.shira.wbpl2.modal;
 
 public class Game {
+
     private String date;
-
+    private String time;
     private String opponentTeam;
-
     private String location;
-
     private int ourScore;
-
     private int opponentScore;
-
     private boolean finished;
 
-    public Game(String date, String opponentTeam, String location, int ourScore, int opponentScore, boolean finished) {
+    // Empty constructor
+    public Game() {
+    }
+
+    // Previous constructor
+    public Game(String date, String opponentTeam,
+                String location, int ourScore,
+                int opponentScore, boolean finished) {
+
+        this(date, "", opponentTeam, location,
+                ourScore, opponentScore, finished);
+    }
+
+    // New constructor with game time
+    public Game(String date, String time,
+                String opponentTeam, String location,
+                int ourScore, int opponentScore,
+                boolean finished) {
+
         this.date = date;
+        this.time = time;
         this.opponentTeam = opponentTeam;
         this.location = location;
         this.ourScore = ourScore;
         this.opponentScore = opponentScore;
         this.finished = finished;
-    }
-
-    public Game() {
     }
 
     public String getDate() {
@@ -31,6 +44,14 @@ public class Game {
 
     public void setDate(String date) {
         this.date = date;
+    }
+
+    public String getTime() {
+        return time;
+    }
+
+    public void setTime(String time) {
+        this.time = time;
     }
 
     public String getOpponentTeam() {
@@ -71,17 +92,5 @@ public class Game {
 
     public void setFinished(boolean finished) {
         this.finished = finished;
-    }
-
-    @Override
-    public String toString() {
-        return "Game{" +
-                "date='" + date + '\'' +
-                ", opponent='" + opponentTeam + '\'' +
-                ", location='" + location + '\'' +
-                ", ourScore=" + ourScore +
-                ", opponentScore=" + opponentScore +
-                ", finished=" + finished +
-                '}';
     }
 }

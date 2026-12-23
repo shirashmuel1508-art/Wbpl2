@@ -40,6 +40,18 @@
             android:textSize="16sp"
             android:visibility="gone" />
 
+        <Button
+            android:id="@+id/btnAddGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ הוספת משחק"
+            android:textSize="16sp"
+            android:textColor="#59416F"
+            android:backgroundTint="#FCE4EC"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"/>
+
         <CalendarView
             android:id="@+id/calendarView"
             android:layout_width="match_parent"
@@ -57,6 +69,8 @@
             android:textSize="20sp"
             android:textStyle="bold"
             android:textColor="#59416F"/>
+
+
 
         <LinearLayout
             android:id="@+id/eventsContainer"

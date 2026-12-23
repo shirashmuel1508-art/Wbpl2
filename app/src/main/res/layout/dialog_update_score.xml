@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    android:background="#FFF7FB"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="עדכון תוצאת משחק"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#59416F"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/scoreGameTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="פרטי המשחק"
+        android:textSize="16sp"
+        android:textColor="#9672B0"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Score board -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/card_purple"
+        android:padding="16dp">
+
+        <!-- Our team -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="הקבוצה שלנו"
+                android:textColor="#59416F"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <EditText
+                android:id="@+id/editOurScore"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/card_white"
+                android:inputType="number"
+                android:hint="0"
+                android:maxLength="3"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#59416F"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="32dp"
+            android:layout_height="wrap_content"
+            android:text=":"
+            android:textSize="32sp"
+            android:textColor="#59416F"
+            android:gravity="center"/>
+
+        <!-- Opponent team -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/scoreOpponentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="הקבוצה היריבה"
+                android:textColor="#59416F"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <EditText
+                android:id="@+id/editOpponentScore"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/card_white"
+                android:inputType="number"
+                android:hint="0"
+                android:maxLength="3"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#59416F"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Game finished -->
+
+    <CheckBox
+        android:id="@+id/checkGameFinished"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="המשחק הסתיים"
+        android:textColor="#59416F"
+        android:buttonTint="#9672B0"
+        android:checked="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Save score -->
+
+    <Button
+        android:id="@+id/btnSaveScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="שמירת תוצאה"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#9672B0"/>
+
+    <TextView
+        android:id="@+id/btnCancelScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ביטול"
+        android:textSize="16sp"
+        android:textColor="#9672B0"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="12dp"/>
+
+</LinearLayout>
